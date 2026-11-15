@@ -1,3 +1,15 @@
+> [!NOTE]
+> ### Hytils Reborn has been archived
+> Forge 1.8 users, please use Fabric / Ornithe instead, or use OneClient:
+> - https://polyfrost.org/projects/oneclient
+> - https://mc-guides.codeberg.page/guide/setup/mods/switching_to_ornithe_189/
+> Fabric users, please use Tomeko's Hy mods instead:
+> - https://modrinth.com/mod/hyinfo
+> - https://modrinth.com/mod/hybridge
+> - https://modrinth.com/mod/hybedwars
+> - https://modrinth.com/mod/hychatter
+> - https://modrinth.com/mod/hylobby
+
 # Hytils Reborn
 
 [![Modrinth downloads](https://img.shields.io/modrinth/dt/nF6YaBfO?style=flat&logo=modrinth&label=Modrinth&color=1bd96a)](https://modrinth.com/mod/hytils)
